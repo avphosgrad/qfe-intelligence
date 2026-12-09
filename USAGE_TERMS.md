@@ -1,11 +1,10 @@
-# Usage terms — publication approval pending
+# Usage Terms
 
-This candidate package is prepared for private technical review.
+QFE Intelligence provides historical probabilistic equity forecasts for informational purposes, independent evaluation and non-commercial research.
 
-Public redistribution remains subject to applicable publication rights and authorization.
+- Users may download, inspect and analyze the published datasets for personal and non-commercial research.
+- Commercial redistribution, resale or repackaging requires prior written permission.
+- Forecasts do not constitute investment advice, trading recommendations or guarantees of future performance.
+- All information is provided as is, without warranty of accuracy, completeness or fitness for a particular purpose.
 
-Forecasts are historical informational outputs, not investment, trading or financial advice, trade instructions or guarantees.
-
-Proposed public usage is limited to technical inspection and non-commercial research, subject to final rights clearance.
-
-No public redistribution authorization is asserted by this draft.
+For commercial inquiries, collaborations or feedback, please contact the project owner.
